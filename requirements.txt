@@ -1,0 +1,24 @@
+# Core dependencies
+streamlit==1.31.0
+python-dotenv==1.0.1
+
+# OpenAI and LangChain (compatible versions)
+openai==1.54.0
+langchain==0.3.0
+langchain-openai==0.2.0
+langchain-community==0.3.0
+
+# Vector store
+faiss-cpu==1.7.4
+
+# Web scraping
+beautifulsoup4==4.12.3
+requests==2.31.0
+lxml==5.1.0
+
+# Optional: For advanced scraping (if needed)
+# selenium==4.17.2
+# webdriver-manager==4.0.1
+
+# Utilities
+tiktoken>=0.7
